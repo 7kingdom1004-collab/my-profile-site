@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #F5F1E8;
+  color: #333333;
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeInUp 0.8s ease-out;
+}
+
+/* Scroll animation for sections */
+@keyframes fadeInSection {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-scroll {
+  opacity: 0;
+  animation: fadeInSection 0.8s ease-out forwards;
+}
+
+/* Card hover effect with warm shadow */
+.card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 12px rgba(224, 123, 57, 0.12);
+}
+
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(224, 123, 57, 0.18);
+}
+
+/* Project card hover effects with warm tones */
+.card-hover-blue {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 12px rgba(224, 123, 57, 0.12);
+}
+
+.card-hover-blue:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(224, 123, 57, 0.2);
+}
+
+.card-hover-purple {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 12px rgba(224, 123, 57, 0.12);
+}
+
+.card-hover-purple:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(224, 123, 57, 0.2);
+}
+
+.card-hover-green {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 12px rgba(224, 123, 57, 0.12);
+}
+
+.card-hover-green:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(224, 123, 57, 0.2);
+}
+
+/* Navigation active state */
+.nav-btn.active {
+  border-color: #E07B39;
+  color: #E07B39;
+  background-color: rgba(224, 123, 57, 0.1);
+}
+
+/* Smooth transitions */
+a,
+button {
+  transition: all 0.3s ease;
+}
+
+/* Text gradient - warm tones */
+.text-gradient {
+  background: linear-gradient(135deg, #E07B39, #D5A365);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Responsive text sizing */
+@media (max-width: 640px) {
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  h2 {
+    font-size: 1.875rem;
+  }
+
+  .text-2xl {
+    font-size: 1.5rem;
+  }
+}
+
+/* Additional hover states */
+button:hover {
+  text-shadow: 0 0 10px rgba(224, 123, 57, 0.4);
+}
+
+/* Loading animation */
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Scrollbar styling - warm gradient */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F5F1E8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #E07B39, #D5A365);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #D66B2A, #C59855);
+}
